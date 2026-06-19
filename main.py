@@ -8,7 +8,7 @@ import asyncio
 import time
 from datetime import datetime, timezone
 
-TOKEN = "MTUxNzI5NDc3MDEyMzQ0NDMwNQ.GQMcX_.A3448BuqexPkxxXZFuL7EX78qI29RmJ85QufR0"
+TOKEN = os.environ.get("TOKEN")
 GUILD_ID = 1511797555221106728
 CHANNEL_ID = 1517293727553556561
 LOG_CHANNEL_ID = 1517302967999533327
